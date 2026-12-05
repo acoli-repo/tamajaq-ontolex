@@ -1,4 +1,4 @@
-# URL	FILE_TYPE	LANG_CODE	LANG_NAME
-https://raw.githubusercontent.com/acoli-repo/acoli-dicts/master/stable/panlex/biling-tsv/panlex-20191001-csv-tsv/ttq.zip	TSV	ttq	Tawallammat Tamajaq
-https://raw.githubusercontent.com/acoli-repo/acoli-dicts/master/stable/panlex/biling-tsv/panlex-20191001-csv-tsv/tzm.zip	TSV	tzm	Central Atlas Tamazight
-https://raw.githubusercontent.com/acoli-repo/acoli-dicts/master/stable/panlex/biling-tsv/panlex-20191001-csv-tsv/kab.zip	TSV	kab	Kabyle
+# URL	FILE_TYPE	TARGET_DIR	LANG_NAME
+https://raw.githubusercontent.com/acoli-repo/acoli-dicts/master/stable/panlex/biling-tsv/panlex-20191001-csv-tsv/ttq.zip	TSV	tsv/panlex/ttq/	Tawallammat Tamajaq
+https://raw.githubusercontent.com/acoli-repo/acoli-dicts/master/stable/panlex/biling-tsv/panlex-20191001-csv-tsv/tzm.zip	TSV	tsv/panlex/tzm/	Central Atlas Tamazight
+https://raw.githubusercontent.com/acoli-repo/acoli-dicts/master/stable/panlex/biling-tsv/panlex-20191001-csv-tsv/kab.zip	TSV	tsv/panlex/kab/	Kabyle
