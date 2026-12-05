@@ -1,5 +1,4 @@
 # Keep GitHub Pages lean: only the live site is tracked.
-*
 !.gitignore
 !README.md
 !index.html
