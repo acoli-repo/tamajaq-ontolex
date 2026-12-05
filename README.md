@@ -1,5 +1,7 @@
 # Linked OntoLex dictionaries for Amazigh (Berber) languages
 
+- `acoli-dicts/`
+    - OntoLex data for three Amazigh languages from ACoLi Dicts (originally from PanLex, see there for metadata)
 - `dilaf/` 
 	- dictionnaire tamajaq-français destiné à l'enseignement du cycle de base 1, 2007, Soutéba, about 5200 entries
 		- probably Tawallammat Tamajaq (Təwəlləmmət) from Niger (Enguehard et al. 2012, § 2.4), ISO ttq. Based on a school dictionary of the nigerial project Soutéba (2006), "Tamajaq-français destiné à l’enseignement du cycle de base 1"
